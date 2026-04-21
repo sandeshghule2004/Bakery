@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Birthday Invitation</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .card {
+            background: white;
+            max-width: 450px;
+            padding: 25px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            animation: fadeIn 2s;
+        }
+
+        h1 {
+            color: #e11d48;
+        }
+
+        h2 {
+            color: #334155;
+        }
+
+        p {
+            color: #555;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .details {
+            margin: 15px 0;
+            background: #f1f5f9;
+            padding: 12px;
+            border-radius: 10px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 6px;
+            background: #e11d48;
+            color: white;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #be123c;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>🎉 Birthday Party 🎉</h1>
+    <h2>You’re Invited!</h2>
+
+    <p>
+        Join us in celebrating the birthday of
+    </p>
+
+    <h2>🎂 SANDESH 🎂</h2>
+
+    <div class="details">
+        <p><b>📅 Date:</b> 25 September 2026</p>
+        <p><b>⏰ Time:</b> 7:00 PM onwards</p>
+        <p><b>📍 Venue:</b> Sunshine Banquet Hall</p>
+    </div>
+
+    <p>
+        Your presence will make the celebration more special 💖
+    </p>
+
+    <button onclick="showMessage()">Confirm Attendance</button>
+</div>
+
+<script>
+    function showMessage() {
+        alert("🎉 Thank you! We are excited to celebrate with you 🎂");
+    }
+</script>
+
+</body>
+</html>
